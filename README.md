@@ -2,8 +2,6 @@
 
 **Frontend Developer & Designer**
 
-I enjoy building thoughtful, user-focused digital experiences with clean interfaces and functional design.
-
 ### About Me
 - 🌸 Frontend Developer passionate about creating intuitive web experiences.
 - 💻 Currently building projects with React, JavaScript and CSS.
